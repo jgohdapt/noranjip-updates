@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "profile": "server2",
+  "version": "0.3.0.21",
+  "sourceCommit": "9977bf28eca545ab46f76a0b5df99c5a007056b0",
+  "manifestSha256": "B0DF22411B87AB5BFD4E7188380EBDC75CD42F08382929A45023BC43095E9048",
+  "packageSha256": "3EC177C41EA9245FE14B46B7E6513E201FCCEE5FC3026F6A4EAACBDC543304A8",
+  "fullValidation": true
+}

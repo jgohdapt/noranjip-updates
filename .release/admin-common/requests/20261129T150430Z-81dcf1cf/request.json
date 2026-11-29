@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "20261129T150430Z-81dcf1cf",
+  "sourceCommit": "9977bf28eca545ab46f76a0b5df99c5a007056b0",
+  "target": "server2",
+  "servers": {
+    "server2": {
+      "version": "0.3.0.21",
+      "manifestSha256": "B0DF22411B87AB5BFD4E7188380EBDC75CD42F08382929A45023BC43095E9048",
+      "previousManifestSha256": "98804D3EA1B827DE47D0D836B6FB74C97C973AFA8559BD2A75787268A3C4D15A"
+    }
+  },
+  "preserved": {
+    "server1": {
+      "version": "0.3.0.19",
+      "manifestSha256": "2C8F17257B011E19742FB4D9BAE7827AE995C5E762C073B0A3EF66626F64FBBB"
+    }
+  }
+}
