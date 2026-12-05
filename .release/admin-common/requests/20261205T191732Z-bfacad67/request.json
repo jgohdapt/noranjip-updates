@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "20261205T191732Z-bfacad67",
+  "sourceCommit": "7979bcf201768348dc5c72d9546b70765f855f66",
+  "target": "server1",
+  "servers": {
+    "server1": {
+      "version": "0.3.0.26",
+      "manifestSha256": "446FDD95C86F3BDB88417D05F68BE173BC26E674809DD26680C3B327248F0793",
+      "previousManifestSha256": "80DF4B97DFED8D6894C5D373BA5217ED206289C960D1D19DDE6010A365B29DE6"
+    }
+  },
+  "preserved": {
+    "server2": {
+      "version": "0.3.0.26",
+      "manifestSha256": "78EC48B155BFC019C32BF47E2397DB4A5022ABF275341DBA7850CE0EE050BF03"
+    }
+  },
+  "follows": {
+    "id": "20261204T084012Z-18303c27",
+    "sourceCommit": "7979bcf201768348dc5c72d9546b70765f855f66",
+    "manifestSha256": "78EC48B155BFC019C32BF47E2397DB4A5022ABF275341DBA7850CE0EE050BF03"
+  }
+}
